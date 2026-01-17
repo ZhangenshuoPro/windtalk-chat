@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WindTalk - 聊天室</title>
+  <link rel="stylesheet" href="/style.css">
+  <!-- 引入Socket.IO客户端（后端提供） -->
+  <script src="/socket.io/socket.io.js"></script>
+</head>
+<body class="chat-page">
+  <!-- 聊天头部：用户列表切换 -->
+  <div class="chat-header">
+    <div class="chat-header-title">WindTalk 聊天室</div>
+    <button id="userListToggle" class="user-list-toggle">
+      <span id="userListIcon">在线用户</span>
+      <span id="onlineCount" class="online-count" style="
+        background: #48bb78;
+        color: white;
+        padding: 2px 6px;
+        border-radius: 10px;
+        font-size: 12px;
+        margin-left: 5px;
+      ">0</span>
+    </button>
+  </div>
+
+  <!-- 聊天主体：消息容器 + 用户列表 -->
+  <div class="chat-main">
+    <div id="messages" class="messages-container"></div>
+    <div id="userListContainer" class="user-list-container"></div>
+  </div>
+
+  <!-- 输入框区域（自适应高度） -->
+  <div class="chat-input-container">
+    <textarea id="messageInput" placeholder="输入消息（Shift+Enter换行）..."></textarea>
+    <button id="sendBtn">发送</button>
+  </div>
+
+  <script src="/chat.js"></script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+{
+  "name": "windtalk-chat",
+  "version": "3.0.0",
+  "description": "完整的实时聊天系统，支持文本、图片和视频消息",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "clean-uploads": "node scripts/cleanup-uploads.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "socket.io": "^4.7.2",
+    "jsonwebtoken": "^9.0.2",
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.3.1",
+    "cors": "^2.8.5",
+    "express-validator": "^7.0.1",
+    "multer": "^1.4.5-lts.1",
+    "helmet": "^7.0.0",
+    "compression": "^1.7.4",
+    "morgan": "^1.10.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "keywords": ["chat", "realtime", "socket.io", "upload", "mobile"],
+  "author": "WindTalk Team",
+  "license": "MIT"
+}

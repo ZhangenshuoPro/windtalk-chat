@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WindTalk - 登录</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="auth-container">
+    <div class="auth-card">
+      <h2 class="auth-title" id="form-title">登录</h2>
+      
+      <!-- 错误提示 -->
+      <div id="error-message" class="error-message"></div>
+
+      <!-- 登录表单 -->
+      <form id="login-form">
+        <div class="form-group">
+          <label for="nickname" class="form-label">昵称</label>
+          <input type="text" class="form-input" id="nickname" name="nickname" placeholder="请输入昵称" required>
+        </div>
+        <div class="form-group">
+          <label for="password" class="form-label">密码</label>
+          <input type="password" class="form-input" id="password" name="password" placeholder="请输入密码" required>
+        </div>
+        <div class="form-group">
+          <label for="inviteCode" class="form-label">邀请码（SHA256）</label>
+          <input type="text" class="form-input" id="inviteCode" name="inviteCode" placeholder="请输入SHA256邀请码" required>
+        </div>
+        <!-- 记住我选项 -->
+        <div class="remember-me">
+          <input type="checkbox" id="rememberMe" name="rememberMe">
+          <label for="rememberMe">记住我（下次免登录）</label>
+        </div>
+        <button type="submit" class="auth-btn">登录</button>
+        <p class="auth-tip">没有账号？<span id="switch-to-register" style="color:#4299e1;cursor:pointer;">立即注册</span></p>
+      </form>
+
+      <!-- 注册表单（默认隐藏） -->
+      <form id="register-form" style="display:none;">
+        <div class="form-group">
+          <label for="reg-nickname" class="form-label">昵称</label>
+          <input type="text" class="form-input" id="reg-nickname" name="reg-nickname" placeholder="请输入2-20字符昵称" required>
+        </div>
+        <div class="form-group">
+          <label for="reg-password" class="form-label">密码</label>
+          <input type="password" class="form-input" id="reg-password" name="reg-password" placeholder="请输入至少6位密码" required>
+        </div>
+        <div class="form-group">
+          <label for="reg-inviteCode" class="form-label">邀请码（SHA256）</label>
+          <input type="text" class="form-input" id="reg-inviteCode" name="reg-inviteCode" placeholder="请输入SHA256邀请码（如1的SHA256）" required>
+        </div>
+        <button type="submit" class="auth-btn">注册</button>
+        <p class="auth-tip">已有账号？<span id="switch-to-login" style="color:#4299e1;cursor:pointer;">返回登录</span></p>
+      </form>
+    </div>
+  </div>
+
+  <script src="/auth.js"></script>
+</body>
+</html>

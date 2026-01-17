@@ -1,0 +1,18 @@
+{
+  "ignore": [
+    "chat_history.txt",
+    "chat_history_*.txt",
+    "logs/**/*",
+    ".env",
+    "accounts.json"
+  ],
+  "watch": [
+    "server.js",
+    "socketHandler.js",
+    "auth.js",
+    "api.js",
+    "accountsManager.js",
+    "config.js"
+  ],
+  "ext": "js,json"
+}
